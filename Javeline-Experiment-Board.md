@@ -1,1 +1,1 @@
-![](https://github.com/NoviaHuang/img)
+![](https://github.com/NoviaHuang/img/blob/master/Javelin-ExperimentBoard.jpg)
