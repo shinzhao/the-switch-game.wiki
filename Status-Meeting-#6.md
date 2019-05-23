@@ -1,0 +1,1 @@
+[Status Meeting #6](https://github.com/NoviaHuang/img/blob/master/CSC473-PRESENT%236.pptx)
