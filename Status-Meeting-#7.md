@@ -1,0 +1,8 @@
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/P7/1.png)
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/P7/2.png)
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/P7/3.png)
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/P7/4.png)
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/P7/5.png)
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/P7/6.png)
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/P7/7.png)
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/P7/8.png)
