@@ -1,1 +1,8 @@
 [Status Meeting #6](https://github.com/NoviaHuang/img/blob/master/CSC473-PRESENT%236.pptx)
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/P6/1.png)
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/P6/2.png)
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/P6/3.png)
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/P6/4.png)
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/P6/5.png)
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/P6/6.png)
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/P6/7.png)
