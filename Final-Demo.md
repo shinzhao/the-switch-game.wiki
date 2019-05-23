@@ -1,0 +1,7 @@
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/Demo/1.png)
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/Demo/2.png)
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/Demo/3.png)
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/Demo/4.png)
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/Demo/5.png)
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/Demo/6.png)
+![](https://github.com/shinzhao/the-switch-game/blob/master/wiki/Demo/7.png)
